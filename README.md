@@ -30,7 +30,9 @@ multilingual_rag/
 │   └── translate.sh              # Batch script for translating prediction outputs
 ├── translated_benchmark_files/   # Storage for translated benchmark files
 ├── requirements.txt              # Project dependencies
-└── human_annotation.py           # To create annotation.xlsx file for human evaluation of translations
+├── human_annotation.py           # To create annotation.xlsx file for human evaluation of translations
+├── annotation.xlsx               # Excel file shared with humans for rating the translation quality
+├── annotation_completed.xlsx     # File containing human ratings for translations
 ├── token_counter.py              # Utility to count tokens in retrieved passages
 ├── job.sh                        # SLURM script to run Qdrant container and RAG pipeline
 └── eval.sh                       # SLURM script to run evaluation scripts
