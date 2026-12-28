@@ -7,8 +7,7 @@ The codebase supports embedding generation, vector indexing using **Qdrant**, mu
 ---
 
 ## Authors & Contributors
-- **Ronak Wani**
-- **Sai Teja Sunku**
+- **Anonymous**
 
 ---
 
@@ -31,6 +30,7 @@ multilingual_rag/
 │   └── translate.sh              # Batch script for translating prediction outputs
 ├── translated_benchmark_files/   # Storage for translated benchmark files
 ├── requirements.txt              # Project dependencies
+└── human_annotation.py           # To create annotation.xlsx file for human evaluation of translations
 ├── token_counter.py              # Utility to count tokens in retrieved passages
 ├── job.sh                        # SLURM script to run Qdrant container and RAG pipeline
 └── eval.sh                       # SLURM script to run evaluation scripts
