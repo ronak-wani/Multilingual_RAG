@@ -17,25 +17,25 @@ The codebase supports embedding generation, vector indexing using **Qdrant**, mu
 multilingual_rag/
 ├── baselines/
 │   ├── __init__.py
-│   └── dense_rag.py              # Main pipeline for indexing, retrieval, and LLM inference
+│   └── dense_rag.py                          # Main pipeline for indexing, retrieval, and LLM inference
 ├── evals/
-│   ├── eval_xor_retrieve.py      # Evaluates retrieval metrics (Recall@2kt, Recall@5kt)
+│   ├── eval_xor_retrieve.py                  # Evaluates retrieval metrics (Recall@2kt, Recall@5kt)
 ├── utils/
 │   ├── __init__.py
-│   ├── model_config.py           # Configuration registry and batch generation for LLMs
-│   ├── prompts.py                # Few-shot prompts for QA in multiple languages
-│   ├── xor_benchmark_translate.py # Translates XOR benchmark ground-truth answers (TranslateGemma)
-│   ├── llm_pred_translate.py     # Translates LLM target-language predictions to English
-│   ├── preprocess.sh             # Wikipedia data download, extraction, and dataset download
-│   └── translate.sh              # Batch script for translating prediction outputs
-├── translated_benchmark_files/   # Storage for translated benchmark files
-├── requirements.txt              # Project dependencies
-├── human_annotation.py           # To create annotation.xlsx file for human evaluation of translations
-├── annotation.xlsx               # Excel file shared with humans for rating the translation quality
-├── annotation_completed.xlsx     # File containing human ratings for translations
-├── token_counter.py              # Utility to count tokens in retrieved passages
-├── job.sh                        # SLURM script to run Qdrant container and RAG pipeline
-└── eval.sh                       # SLURM script to run evaluation scripts
+│   ├── model_config.py                       # Configuration registry and batch generation for LLMs
+│   ├── prompts.py                            # Few-shot prompts for QA in multiple languages
+│   ├── xor_benchmark_translate.py            # Translates XOR benchmark ground-truth answers (TranslateGemma)
+│   ├── llm_pred_translate.py                 # Translates LLM target-language predictions to English
+│   ├── preprocess.sh                         # Wikipedia data download, extraction, and dataset download
+│   └── translate.sh                          # Batch script for translating prediction outputs
+├── translated_benchmark_files/               # Storage for translated benchmark files
+├── requirements.txt                          # Project dependencies
+├── human_annotation.py                       # To create annotation.xlsx file for human evaluation of translations
+├── annotation.xlsx                           # Excel file shared with humans for rating the translation quality
+├── human_annotations_complete_merge.xlsx     # File containing human ratings for translations
+├── token_counter.py                          # Utility to count tokens in retrieved passages
+├── job.sh                                    # SLURM script to run Qdrant container and RAG pipeline
+└── eval.sh                                   # SLURM script to run evaluation scripts
 ```
 
 ---
